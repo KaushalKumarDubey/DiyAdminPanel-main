@@ -1,0 +1,35 @@
+.slot-list-container {
+  padding: 0 10px;
+  margin: 0 auto;
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 20px;
+}
+
+.slot-item {
+  padding: 8px 0px;
+  border: 1px solid #e1ecef;
+  border-radius: 8px;
+  text-align: center;
+  background: #ecf7fa;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+}
+
+.date-label {
+  font-weight: 600;
+  width: 50px;
+}
+
+.pay-w {
+  width: 100% !important;
+}
+
+.slot-input-width{
+  width: 60px;
+}

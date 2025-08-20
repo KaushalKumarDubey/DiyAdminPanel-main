@@ -1,0 +1,46 @@
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  background-color: #e6f4ff;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-icon {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.user {
+  font-size: 16px;
+  margin-left: 8px;
+  display: block;
+}
+
+.searchbar {
+  width: 15rem;
+}
+
+@media (max-width: 768px) {
+  .searchbar {
+    width: 13rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .searchbar {
+    display: none; /* Hide search bar on very small screens */
+  }
+
+  .user {
+    display: none; /* Hide user name and only show avatar on small screens */
+  }
+}

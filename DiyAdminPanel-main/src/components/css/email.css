@@ -1,0 +1,24 @@
+.f-20 {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.label {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.check {
+  height: 1.5rem;
+  width: 1.5rem;
+  margin-right: 10px;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 2px;
+}

@@ -1,0 +1,29 @@
+.filter-box {
+  border-radius: 6px;
+  width: 98%;
+  padding: 0px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.table-cell-wrap {
+  white-space: pre-wrap; 
+  word-break: break-word; 
+  max-width: 100%; 
+}
+
+.top-back {
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  width: 76vw;
+  background-color: aliceblue;
+}
+
+.iti-details {
+  padding-top: 100px;
+}

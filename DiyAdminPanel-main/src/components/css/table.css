@@ -1,0 +1,11 @@
+.table-container{
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light shadow for a subtle effect */
+  border-radius: 8px; /* Optional: Add some rounding to the edges */
+  overflow: hidden; 
+  min-width: "600px"
+}
+
+:where(.css-dev-only-do-not-override-qnu6hi).ant-pagination .ant-pagination-options-size-changer {
+  display: none;
+}
+

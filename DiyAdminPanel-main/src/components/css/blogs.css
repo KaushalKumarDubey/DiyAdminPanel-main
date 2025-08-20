@@ -1,0 +1,82 @@
+.blog-form-container {
+  width: 100%;
+  max-width: 100%;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+}
+
+.blog-form {
+  margin-bottom: 10vh;
+}
+
+.blog-form-container .blog-heading {
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+}
+.blog-form-container .blog-heading:hover {
+  color: #1677ff;
+}
+
+.blog-form .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.filter-content {
+  display: flex;
+  flex-wrap: wrap !important ;
+  justify-content: space-between;
+  border: 1px solid rgb(247, 225, 209);
+  background-color: rgb(247, 225, 209);
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+.filter-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.filter-box div {
+  margin-right: 5px;
+}
+
+.blog-i-w {
+  min-width: 130px;
+}
+
+.pagination-box {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 5px;
+}
+
+.blog-submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.blog-submit .btn {
+  width: 30vw;
+}
+
+.full-width-form-item {
+  width: 100%;
+}
+
+:where(.css-dev-only-do-not-override-qnu6hi).ant-form-item
+  .ant-form-item-control-input-content {
+  max-width: 100%;
+}
+
+.blog-img {
+  height: 120px;
+  width: 150px;
+  border-radius: 10px;
+}
